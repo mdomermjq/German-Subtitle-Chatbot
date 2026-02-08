@@ -8,9 +8,9 @@ It’s simple, fast, and surprisingly fun to chat with.
 ---
 
 ## Motivation
-Learning foreign languages has always been my hobby and the best way to learn is by imitating real conversations. However, having a chat partner to practise 24*7 is invaluable.
+The best way to learn foreign languages is by imitating real conversations. However, having a chat partner to practise 24*7 is invaluable.
 Hence, I decided to create this engaging chatbot that uses subtitles from TV shows as responses.
-Subtitles from TV shows capture natural phrases, everyday expressions, and a wide vocabulary. This helps me improve my German and builds confidence.
+Subtitles from TV shows capture natural phrases, everyday expressions, and a wide vocabulary. This helps my clients improve their German and builds confidence.
 It’s also ideal for beginners and intermediate learners who want exposure to the 20% of German that appears most often in conversations.
 
 ---
@@ -102,6 +102,7 @@ streamlit run demo/streamlit_app.py
    * an English translation labeled clearly as **Translation:**
 
 ---
+
 
 
 
